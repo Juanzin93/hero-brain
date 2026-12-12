@@ -1,0 +1,9 @@
+.env
+.env.*
+*.before_*
+before_goals/
+decisions*.jsonl
+memory*.json
+self_review/state.json
+self_review/.labpass
+__pycache__/

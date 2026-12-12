@@ -1,0 +1,12 @@
+[Unit]
+Description=Hero brain: the LLM that makes the autonomous hero's decisions (/srv/hero_brain)
+After=network-online.target ollama.service
+
+[Service]
+WorkingDirectory=/srv/hero_brain
+ExecStart=/srv/discord_bot/venv/bin/python /srv/hero_brain/hero_brain.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
